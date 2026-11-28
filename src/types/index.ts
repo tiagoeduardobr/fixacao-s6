@@ -38,3 +38,13 @@ export type ExerciseCardProps = {
   technologies: string;
   onPress: () => void;
 };
+
+/** Dados de uma cafeteria exibida no mapa. */
+export type CoffeeShop = {
+  id: string;
+  name: string;
+  neighborhood: string;
+  rating: number;
+  latitude: number;
+  longitude: number;
+};

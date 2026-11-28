@@ -45,7 +45,7 @@ function ExerciseCard({
   );
 }
 
-/** Menu inicial com acesso aos dois exercícios. */
+/** Menu inicial com acesso aos exercícios. */
 export default function HomeScreen() {
   return (
     <ScrollView contentContainerStyle={styles.container}>
@@ -75,6 +75,22 @@ export default function HomeScreen() {
             description="Descubra sua posição, consulte as coordenadas e visualize no mapa."
             technologies="Location · Linking"
             onPress={() => router.push('/location')}
+          />
+
+          <ExerciseCard
+            number="03"
+            title="Mapa das cafeterias"
+            description="Encontre cafeterias de Florianópolis e navegue pelo mapa."
+            technologies="Maps · FlatList · Location"
+            onPress={() => router.push('/coffee-map')}
+          />
+
+          <ExerciseCard
+            number="04"
+            title="Câmera de selfie"
+            description="Tire selfies, alterne a câmera e consulte as últimas fotos."
+            technologies="Camera · Permissions · Image"
+            onPress={() => router.push('/selfie-camera')}
           />
         </View>
 

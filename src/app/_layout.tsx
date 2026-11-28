@@ -1,4 +1,10 @@
 import { Stack } from 'expo-router';
+import * as SplashScreen from 'expo-splash-screen';
+
+SplashScreen.setOptions({
+  duration: 300,
+  fade: true,
+});
 
 export default function RootLayout() {
   return (
@@ -34,6 +40,20 @@ export default function RootLayout() {
         name="location"
         options={{
           title: 'Onde estou?',
+        }}
+      />
+
+      <Stack.Screen
+        name="coffee-map"
+        options={{
+          title: 'Mapa das cafeterias',
+        }}
+      />
+
+      <Stack.Screen
+        name="selfie-camera"
+        options={{
+          title: 'Câmera de selfie',
         }}
       />
     </Stack>
